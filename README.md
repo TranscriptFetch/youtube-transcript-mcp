@@ -73,5 +73,6 @@ The assistant lists the videos, pulls the transcripts and answers with quotes an
 
 ## More
 
+- What it does, with setup for each client and example prompts: [YouTube MCP server](https://transcriptfetch.com/youtube-mcp-server?utm_source=github&utm_medium=mcp&utm_campaign=youtube-transcript-mcp)
 - Full setup and tool reference: [transcriptfetch.com/docs/mcp/youtube](https://transcriptfetch.com/docs/mcp/youtube?utm_source=github&utm_medium=mcp&utm_campaign=youtube-transcript-mcp)
-- The same server also reads TikTok and Instagram: [youtube-tiktok-instagram-transcript-mcp](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp)
+- The same server also reads TikTok and Instagram: [youtube-tiktok-instagram-transcript-mcp](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp). See the [TikTok MCP server](https://transcriptfetch.com/tiktok-mcp-server?utm_source=github&utm_medium=mcp&utm_campaign=youtube-transcript-mcp) and [Instagram MCP server](https://transcriptfetch.com/instagram-mcp-server?utm_source=github&utm_medium=mcp&utm_campaign=youtube-transcript-mcp) pages
