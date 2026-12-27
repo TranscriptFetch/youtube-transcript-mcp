@@ -1,0 +1,22 @@
+{
+  "repo_notes": [
+    {
+      "content": "TranscriptFetch is one transcript API for YouTube, TikTok and Instagram, from one video to whole channels. This repository documents its hosted MCP server. There is one server for all three platforms, at https://transcriptfetch.com/mcp. The pages /youtube-mcp-server, /tiktok-mcp-server and /instagram-mcp-server on transcriptfetch.com are web pages about that server, not separate servers.",
+      "author": "TranscriptFetch"
+    },
+    {
+      "content": "Describe what the tools return and how to connect a client. The repository holds no extraction code, so do not describe how transcripts are obtained, and do not use words such as bypass, circumvent or scraping about the service. It is independent and does not use the official YouTube API.",
+      "author": "TranscriptFetch"
+    },
+    {
+      "content": "Pricing facts: 1 credit for a captioned video, failed fetches are free, a new account gets 50 free credits once, and AI transcription of a video without captions is 1 credit per started 5 minutes, charged only when it is delivered. Link https://transcriptfetch.com/pricing for plans.",
+      "author": "TranscriptFetch"
+    }
+  ],
+  "pages": [
+    { "title": "Overview", "purpose": "What the hosted YouTube transcript MCP server does, who it is for, and the one server address." },
+    { "title": "Connect a client", "purpose": "Setup for Claude, Claude Code, Cursor, ChatGPT and clients that only run local servers." },
+    { "title": "Tools", "purpose": "Each tool, its inputs and what it returns, with example prompts." },
+    { "title": "Credits and videos without captions", "purpose": "What a call costs, what is free, and what happens when a video has no captions." }
+  ]
+}
